@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help Haiti and Puerto Rico</title>
+<meta name="claude:search" content="A one-page action guide on how anyone, even on a tight budget, can help Haiti and Puerto Rico. It lists free actions like calling Congress, a copyable call script, key facts to share with sources, and vetted places to give. Styled like a bright Caribbean poster with a sea-and-islands illustration, deep blue, sun yellow and coral.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06202f);--ink:light-dark(#0b1d2a,#eef6f8);--soft:light-dark(#4a5d68,#a9c2cc);--sea:#0a4d72;--deep:#07324d;--sun:#ffc845;--coral:light-dark(#d9452e,#ff7a62);--panel:light-dark(#eef7f9,#0c2f43);--line:light-dark(#cfe2e8,#1d4a61)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,54px);font-weight:800}
+h2{font-size:clamp(26px,4vw,38px);font-weight:800;margin-bottom:8px}
+h3{font-size:20px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 10px;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--coral);text-underline-offset:3px;text-decoration-thickness:2px}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);font-size:18px;margin-bottom:24px}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.hero p{color:#cfe6ef;font-size:19px}
+.hero svg{width:100%;height:auto;display:block;border-radius:16px}
+.pill{display:inline-block;background:var(--sun);color:#07324d;font-weight:700;padding:6px 14px;border-radius:99px;margin:6px 8px 0 0;font-size:15px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--sea);overflow-x:auto}
+nav.scroll a{flex:none;color:#fff;text-decoration:none;padding:10px 14px;border-radius:99px;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:#ffffff22;outline:2px solid var(--sun)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.step{background:var(--panel);border-radius:16px;padding:22px}
+.step .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;font:800 20px Archivo,sans-serif;margin-bottom:12px}
+.step p{color:var(--soft);margin:0}
+.free{font-weight:700;color:var(--coral);font-size:15px;margin-bottom:6px}
+
+/* issues */
+.issues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.issue{border-top:6px solid var(--c);padding-top:14px}
+.issue ul{margin:8px 0 0;padding-left:20px}
+.issue li{margin-bottom:10px}
+.issue b{display:block}
+
+/* script */
+.script{background:var(--sea);color:#fff}
+.script .box{background:#ffffff14;border:1px solid #ffffff33;border-radius:16px;padding:20px;margin-top:14px}
+.script textarea{width:100%;min-height:200px;font:16px/1.5 "Source Sans 3",sans-serif;padding:14px;border-radius:10px;border:0;background:#fff;color:#0b1d2a;resize:vertical}
+.script select{font:16px "Source Sans 3",sans-serif;padding:10px 12px;border-radius:10px;border:0;min-height:44px;background:#fff;color:#0b1d2a}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+button{font:700 16px "Source Sans 3",sans-serif;min-height:44px;padding:10px 18px;border-radius:99px;border:0;background:var(--sun);color:#07324d;cursor:pointer}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.script p{color:#d7ecf3}
+.big{font:800 clamp(22px,3.4vw,30px) Archivo,sans-serif;color:var(--sun)}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:2px;background:var(--line);border-radius:16px;overflow:hidden}
+.fact{background:var(--bg);padding:20px}
+.fact .num{font:800 clamp(28px,4vw,40px) Archivo,sans-serif;color:var(--coral);line-height:1}
+.fact .src{font-size:14px;color:var(--soft);margin-top:6px}
+.tag{font-size:14px;font-weight:700;color:var(--soft);margin-bottom:6px}
+
+/* give */
+.give{background:var(--panel)}
+.orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.org{padding:14px 0;border-bottom:1px solid var(--line)}
+.org a{font-weight:700;font-size:18px}
+.org p{color:var(--soft);margin:4px 0 0}
+.warn{margin-top:26px;background:var(--bg);border-left:6px solid var(--coral);padding:16px 20px;border-radius:0 12px 12px 0}
+.warn p{margin:0 0 6px}
+
+footer{background:var(--deep);color:#cfe6ef;font-size:15px}
+footer p{max-width:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>They don’t need your money. They need your voice.</h1>
+      <p style="margin-top:16px"><b style="color:#ffc845">Haiti and Puerto Rico are closer than you think.</b> Much of what holds them back was decided in Washington, and that means you can help change it. Here are four things anyone can do this week, most of them free.</p>
+      <span class="pill">Call Congress</span><span class="pill">Show up locally</span><span class="pill">Share the facts</span>
+    </div>
+    <svg viewBox="0 0 600 360" role="img" aria-label="Illustration of the Caribbean Sea with Hispaniola, home to Haiti, on the left and Puerto Rico on the right under a rising sun">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a6b"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c8bb0"/><stop offset="1" stop-color="#0a4d72"/></linearGradient>
+      </defs>
+      <rect width="600" height="360" fill="url(#sky)"/>
+      <circle cx="430" cy="170" r="70" fill="#fff3c4"/>
+      <path d="M0 180 C120 168 220 196 340 178 S520 170 600 182 V360 H0Z" fill="#7cc6d8" opacity=".6"/>
+      <rect y="186" width="600" height="174" fill="url(#sea)"/>
+      <!-- Hispaniola -->
+      <path d="M40 206 C70 186 110 192 128 198 C160 184 220 182 262 190 C290 192 318 200 326 212 L40 212Z" fill="#2f7d4f"/>
+      <path d="M40 206 C70 186 110 192 128 198 L128 212 L40 212Z" fill="#1f5f3a"/>
+      <path d="M150 192 C170 176 190 176 206 186" fill="none" stroke="#1f5f3a" stroke-width="5" stroke-linecap="round"/>
+      <path d="M36 214 H330" stroke="#ffe8a8" stroke-width="3" opacity=".7"/>
+      <!-- Puerto Rico -->
+      <path d="M418 212 C432 196 470 192 500 194 C522 194 540 200 552 212Z" fill="#2f7d4f"/>
+      <path d="M440 200 C458 186 478 186 494 196" fill="#1f5f3a"/>
+      <path d="M414 214 H556" stroke="#ffe8a8" stroke-width="3" opacity=".7"/>
+      <!-- waves -->
+      <g stroke="#ffffff" stroke-width="3" fill="none" opacity=".35" stroke-linecap="round">
+        <path d="M60 260 q20 -10 40 0 t40 0"/><path d="M380 280 q20 -10 40 0 t40 0"/><path d="M200 310 q20 -10 40 0 t40 0"/><path d="M470 330 q20 -10 40 0 t40 0"/>
+      </g>
+      <g font-family="Archivo, sans-serif" font-weight="800" fill="#fff">
+        <text x="56" y="246" font-size="22">Haiti</text>
+        <text x="200" y="246" font-size="15" opacity=".75">Dominican Rep.</text>
+        <text x="430" y="246" font-size="22">Puerto Rico</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#do">4 things to do</a><a href="#ask">What to ask for</a><a href="#call">Call script</a><a href="#facts">Facts to share</a><a href="#give">If you give</a>
+</nav>
+
+<section class="band" id="do">
+  <div class="wrap">
+    <h2>Four things anyone can do</h2>
+    <p class="lede">Start with one. A single 3-minute phone call gets logged and counted by your representative’s office.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="ask" style="padding-top:0">
+  <div class="wrap">
+    <h2>What to ask Congress for</h2>
+    <p class="lede">Congress controls these issues directly. Pick the one you care about most.</p>
+    <div class="issues" id="issues"></div>
+  </div>
+</section>
+
+<section class="band script" id="call">
+  <div class="wrap">
+    <h2>Your 3-minute call script</h2>
+    <p>Call the Capitol switchboard at <span class="big">(202) 224-3121</span> and ask for your senator or representative. The House also has its own line, (202) 225-3121. Don’t know who they are? Find your representative at <a href="https://www.house.gov/representatives/find-your-representative">house.gov</a> and your senators at <a href="https://www.senate.gov/senators/senators-contact.htm">senate.gov</a>.</p>
+    <div class="box">
+      <div class="row">
+        <label for="topic"><b>Issue:</b></label>
+        <select id="topic"></select>
+        <button id="copy" type="button">Copy script</button>
+        <span id="msg" role="status" aria-live="polite"></span>
+      </div>
+      <textarea id="text" aria-label="Call script, editable"></textarea>
+      <p style="margin:10px 0 0;font-size:15px">Fill in your name and ZIP code. You can edit the text before you copy it, and you can paste it into an email or the contact form on their website too.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="facts">
+  <div class="wrap">
+    <h2>Facts worth sharing</h2>
+    <p class="lede">Both places mostly make the news during disasters. The longer story is what moves people.</p>
+    <div class="facts" id="factlist"></div>
+  </div>
+</section>
+
+<section class="band give" id="give">
+  <div class="wrap">
+    <h2>If you do give, give locally led</h2>
+    <p class="lede">Even $5 goes far with a well-run group rooted in the community. Check any group on <a href="https://www.charitynavigator.org">Charity Navigator</a> or <a href="https://www.guidestar.org">Candid</a> before giving, since organizations change over time.</p>
+    <div class="orgs">
+      <div><h3>Haiti</h3><div id="ht"></div></div>
+      <div><h3>Puerto Rico</h3><div id="pr"></div></div>
+    </div>
+    <div class="warn">
+      <p><b>Be careful with</b></p>
+      <p>Crowdfunding campaigns that pop up right after a disaster, which are often impossible to verify.</p>
+      <p style="margin:0">“Voluntourism” trips, which cost a lot and often help the traveler more than the community. The money you’d spend on the trip does more good as a donation.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p><b style="color:#fff">Pass this page on.</b> The changes that matter most, like fixing shipping rules, stopping gun trafficking and settling Puerto Rico’s status, only happen when enough people keep asking.</p>
+    <p style="margin:0">Figures are approximate and come from the sources named beside them. Laws and programs change, so check current status before citing.</p>
+  </div>
+</footer>
+
+<script>
+{
+const steps=[
+  ["Call or email Congress","Free","Your representative and senators decide shipping rules, disaster aid, deportations and gun-trafficking enforcement. Personal calls from voters in their district carry the most weight."],
+  ["Show up in your community","Free","Haitian and Puerto Rican communities live all over the US. Local groups need help with immigration clinics, food drives, English classes and translation. Speaking Spanish or Haitian Creole makes you especially useful."],
+  ["Spend where you already spend","No extra cost","Buy Haitian and Puerto Rican coffee, art, hot sauce and other goods, ideally straight from the people who make them. It isn’t charity, just money you’d spend anyway, sent somewhere better."],
+  ["Share the real story","Free","Send this page to someone. Post one fact below. Most people have never heard of Haiti’s independence debt or the Jones Act."]
+];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="step"><div class="n">${i+1}</div><div class="free">${s[1]}</div><h3>${s[0]}</h3><p>${s[2]}</p></div>`).join('');
+
+const issues=[
+  ["Puerto Rico","#d9452e",[
+    ["Exempt Puerto Rico from the Jones Act","This 1920 shipping law makes goods from the mainland cost more, because only US-built, US-crewed ships can carry them."],
+    ["Equal Medicaid funding","Puerto Rico gets less federal Medicaid money than the states, even though its residents are US citizens."],
+    ["A fair say over its own finances","The PROMESA oversight board, which Puerto Ricans didn’t elect, controls major budget decisions."],
+    ["Fast, full disaster aid","Federal help after Hurricane María was slow, and some recovery money took years to arrive."]
+  ]],
+  ["Haiti","#0a4d72",[
+    ["Stop gun trafficking from the US","The UN found that most guns and ammunition trafficked to Haiti come from the US, especially Florida. Ask for stronger enforcement."],
+    ["Protect Haitians in the US","Ask your members to support Temporary Protected Status (TPS) and to pause deportations to a country where gangs control much of the capital."],
+    ["Fund the security mission well, with accountability","Haiti needs help against gangs. Funding should come with strict rules against abuse, because past missions caused real harm."],
+    ["Make the UN keep its cholera promise","In 2016 the UN apologized for bringing cholera to Haiti and asked for $400 million. Its cholera fund received only about $22 million."]
+  ]]
+];
+document.getElementById('issues').innerHTML=issues.map(g=>`<div class="issue" style="--c:${g[1]}"><h3>${g[0]}</h3><ul>${g[2].map(i=>`<li><b>${i[0]}</b>${i[1]}</li>`).join('')}</ul></div>`).join('');
+
+const ask={
+  "Puerto Rico: Jones Act":"exempt Puerto Rico from the Jones Act. The law raises the cost of food, fuel and building materials for 3 million US citizens who already earn far less than people in any state.",
+  "Puerto Rico: Medicaid":"give Puerto Rico Medicaid funding equal to the states. Its residents are US citizens and deserve the same health coverage support.",
+  "Haiti: gun trafficking":"support stronger enforcement against gun smuggling from the US to Haiti. American weapons are arming the gangs that control much of Port-au-Prince.",
+  "Haiti: TPS and deportations":"support Temporary Protected Status for Haitians and pause deportations to Haiti while gangs control much of the capital.",
+  "Haiti: UN cholera fund":"press the UN and the US to fully fund the cholera response the UN promised Haiti in 2016. UN peacekeepers caused the epidemic. The UN asked for $400 million, and its cholera fund received only about $22 million."
+};
+const sel=document.getElementById('topic'),ta=document.getElementById('text'),msg=document.getElementById('msg');
+sel.innerHTML=Object.keys(ask).map(k=>`<option>${k}</option>`).join('');
+const fill=()=>{ta.value=`Hi, my name is ___ and I’m a constituent in ZIP code ___.\n\nI’m calling to ask the [Representative / Senator] to ${ask[sel.value]}\n\nThis matters to me, and I’d like to know where they stand. Thank you for your time.`};
+sel.addEventListener('change',fill);fill();
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(ta.value);msg.textContent='Copied';}
+  catch(e){ta.select();msg.textContent='Selected. Press Ctrl+C or ⌘C to copy';}
+  setTimeout(()=>msg.textContent='',3000);
+});
+
+const facts=[
+  ["Haiti","150 million francs","France’s 1825 demand, backed by warships, that Haiti pay former slaveholders for its own freedom. Haiti paid it, plus loans taken out to cover it, until 1947.","Source: New York Times investigation “The Ransom,” 2022"],
+  ["Haiti","$21–115 billion","Estimated long-run cost of that debt to Haiti’s economy.","Source: New York Times, 2022"],
+  ["Haiti","About 10,000 deaths","From the cholera epidemic that started near a UN peacekeeping base in 2010, with about 820,000 suspected cases through 2022.","Source: Haitian Ministry of Health, reported by the UN"],
+  ["Haiti","$22 million of $400 million","What the UN’s cholera fund actually received after it asked for $400 million in 2016.","Source: UN Haiti Cholera Response trust fund reports"],
+  ["Puerto Rico","US citizens since 1917","But those living on the island can’t vote for president and have no voting member of Congress.","Source: Jones–Shafroth Act, 1917"],
+  ["Puerto Rico","About 2,975 deaths","Estimated toll of Hurricane María in 2017, far above the first official count of 64.","Source: George Washington University study, 2018"],
+  ["Puerto Rico","About 2× the shipping cost","Moving a container from the US East Coast to Puerto Rico (about $3,063) versus the nearby Dominican Republic (about $1,504). Jones Act supporters dispute how much of the gap the law causes.","Source: Federal Reserve Bank of New York, 2012"]
+];
+document.getElementById('factlist').innerHTML=facts.map(f=>`<div class="fact"><div class="tag">${f[0]}</div><div class="num">${f[1]}</div><p style="margin:10px 0 0">${f[2]}</p><div class="src">${f[3]}</div></div>`).join('');
+
+const orgs={
+  ht:[["Partners In Health","https://www.pih.org","Hospitals and clinics run with Haitian staff for decades. Known in Haiti as Zanmi Lasante."],
+      ["Fonkoze","https://fonkoze.org","Small loans and training, mostly for women in rural Haiti."],
+      ["Ayiti Community Trust","https://ayiticommunitytrust.org","Haitian-led fund supporting local community projects."]],
+  pr:[["Casa Pueblo","https://casapueblo.org","Community solar power in the mountain town of Adjuntas, built to keep the lights on after storms."],
+      ["Fundación Comunitaria de Puerto Rico","https://www.fcpr.org","Puerto Rico’s community foundation, funding local groups across the island."],
+      ["ConPRmetidos","https://conprmetidos.org","Supports local nonprofits and entrepreneurs working on recovery."]]
+};
+for(const k in orgs)document.getElementById(k).innerHTML=orgs[k].map(o=>`<div class="org"><a href="${o[1]}">${o[0]}</a><p>${o[2]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
